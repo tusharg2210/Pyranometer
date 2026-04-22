@@ -101,7 +101,3 @@ public/
   circuit-diagram.png     # Schematic shown on Presentation page
 ```
 
-## License
-
-Private / educational use unless you add an explicit license.
-# Pyranometer
